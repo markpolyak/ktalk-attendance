@@ -124,3 +124,7 @@ python3 build_name_overrides.py файл1.xls ...   # конкретные фа�
 опирается на три вещи: заголовок `Participants`, строки-ссылки с именами
 (`AXLink`) и следующий за именем текст вида `123456 R3301`. Если «Толк» изменит
 разметку, править нужно `parse_participants` в `ktalk_attendance.py`.
+
+## Лицензия
+
+[MIT](LICENSE).
