@@ -1,0 +1,6 @@
+output/
+name_overrides.csv
+ktalk_axdump
+__pycache__/
+*.pyc
+.DS_Store
